@@ -1,0 +1,16 @@
+# C build artifacts
+*.o
+*.obj
+*.dbg.o
+
+# Binaries
+fpga_conv
+fpga_conv.exe
+fpga_conv_dbg
+fpga_conv_dbg.exe
+
+# Generated payload/output artifacts
+payload.bin
+
+# Local editor config
+.vscode/
